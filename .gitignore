@@ -1,0 +1,16 @@
+*.hi
+*.o
+*.exe
+*.dyn_hi
+*.dyn_o
+
+biolab
+biolab-tests
+
+.stack-work/
+dist/
+dist-newstyle/
+
+.vscode/
+.DS_Store
+Thumbs.db
